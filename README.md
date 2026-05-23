@@ -79,8 +79,8 @@ These features helped capture operational shipment patterns that were not direct
 shipment-delay-predictor/
 │
 ├── data/
-│   ├── ecommerce_shipping.csv              # Raw dataset
-│   └── processed_data.csv                  # Cleaned & feature-engineered dataset
+│   ├── ecommerce_shipping.csv              # Raw dataset but not included in the repo
+│   └── processed_data.csv                  # Cleaned & feature-engineered dataset is included in the repo
 │
 ├── notebooks/
 │   ├── 01_EDA.ipynb                        # Exploratory Data Analysis
@@ -105,7 +105,7 @@ shipment-delay-predictor/
 │
 ├── models/
 │   ├── xgb_model.pkl                       # Final XGBoost model
-│   └── rf_model.pkl                        # Random Forest baseline model
+│   └── rf_model.pkl                        # Random Forest baseline model ( not included in the repo )
 │
 ├── dashboard/
 │   └── app.py                              # Streamlit dashboard application
