@@ -1,4 +1,4 @@
-# 🚚 Shipment Delay Predictor
+#  Shipment Delay Predictor
 
 An end-to-end machine learning project that predicts shipment delivery delays for e-commerce logistics operations using XGBoost and SHAP explainability.
 
@@ -13,7 +13,7 @@ to help supply chain teams proactively identify high-risk shipments and understa
 
 ---
 
-# 📌 Problem Statement
+#  Problem Statement
 
 E-commerce companies often face operational challenges due to delayed deliveries, leading to:
 - Reduced customer satisfaction
@@ -28,7 +28,7 @@ This project aims to:
 
 ---
 
-# 📊 Dataset
+#  Dataset
 
 - **Source:** Kaggle — E-Commerce Shipping Dataset
 - **Records:** 10,999 shipments
@@ -43,7 +43,7 @@ This project aims to:
 
 ---
 
-# 🛠️ Tech Stack
+#  Tech Stack
 
 | Category | Tools |
 |----------|-------|
@@ -57,7 +57,7 @@ This project aims to:
 
 ---
 
-# ⚙️ Feature Engineering
+#  Feature Engineering
 
 Several engineered features were created to improve predictive performance and business interpretability.
 
@@ -73,7 +73,7 @@ These features helped capture operational shipment patterns that were not direct
 
 ---
 
-# 📁 Project Structure
+#  Project Structure
 
 ```bash
 shipment-delay-predictor/
@@ -117,7 +117,7 @@ shipment-delay-predictor/
 
 ---
 
-# 🔍 Exploratory Data Analysis (EDA)
+#  Exploratory Data Analysis (EDA)
 
 Key findings from exploratory analysis:
 
@@ -142,7 +142,7 @@ Prior purchase history did not show a stable trend with shipment delays, indicat
 
 ---
 
-# 🤖 Machine Learning Models
+#  Machine Learning Models
 
 Multiple machine learning models were trained and evaluated.
 
@@ -153,11 +153,11 @@ Multiple machine learning models were trained and evaluated.
 | **XGBoost** | **68.0%** | **0.665** | **0.716** |
 
 ### Final Selected Model
-✅ **XGBoost** was selected as the final production model due to its superior ROC-AUC performance and better handling of non-linear relationships.
+ **XGBoost** was selected as the final production model due to its superior ROC-AUC performance and better handling of non-linear relationships.
 
 ---
 
-# 🧠 SHAP Explainability Analysis
+#  SHAP Explainability Analysis
 
 SHAP (SHapley Additive Explanations) was used to interpret model predictions and understand the operational drivers behind shipment delays.
 
@@ -170,6 +170,7 @@ SHAP (SHapley Additive Explanations) was used to interpret model predictions and
 SHAP analysis improves model transparency and enables supply chain managers to make data-driven operational decisions.
 
 > Dataset is from Kaggle. Processed data and model are included in repo.
+
 > Dashboard is ready to run directly!
 
 ---
@@ -190,7 +191,7 @@ SHAP analysis improves model transparency and enables supply chain managers to m
 
 ---
 
-## 🚀 How to Run the Project
+##  How to Run the Project
 
 ## 1. Clone Repository
 
@@ -229,7 +230,7 @@ streamlit run app.py
 > No additional setup needed — dashboard is ready to run!
 ---
 
-# 💼 Business Impact
+#  Business Impact
 
 Developed an XGBoost-based shipment delay prediction system with SHAP explainability to identify high-risk shipments before dispatch.
 
@@ -244,22 +245,22 @@ This enables logistics teams to proactively monitor high-risk shipments and opti
 
 ---
 
-# 📝 Resume Bullet
+#  Resume Bullet
 
 > Built an end-to-end shipment delay prediction system using XGBoost and SHAP explainability, achieving 0.716 ROC-AUC on 11K+ e-commerce shipments and deploying an interactive Streamlit dashboard to identify major operational delay drivers.
 
 ---
 
-# 👨‍💻 Author
+#  Author
 
 **Himanchal Mishra**
 
-- 💼 LinkedIn: https://www.linkedin.com/in/himanchal-mishra/
-- 🐙 GitHub: https://github.com/Himanchal-Mishra
+-  LinkedIn: https://www.linkedin.com/in/himanchal-mishra/
+-  GitHub: https://github.com/Himanchal-Mishra
 
 ---
 
-# 📄 License
+#  License
 
 This project is licensed under the MIT License.
 
